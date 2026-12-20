@@ -80,13 +80,13 @@ identity:
 | Project | Description | Language | Stars |
 |:---|:---|:---:|:---:|
 | 📦 [**Multi-Gesture-Recognition-for-Stroke-Rehabilitation-Using-sEMG-Signals**](https://github.com/Prasoonm11/Multi-Gesture-Recognition-for-Stroke-Rehabilitation-Using-sEMG-Signals) | Summer Internship Project at MNIT Jaipur -2025 | Jupyter Notebook | ⭐ 0 |
-| 📦 [**sardisense**](https://github.com/Prasoonm11/sardisense) | No description provided. | — | ⭐ 0 |
+| 🔷 [**sardisense**](https://github.com/Prasoonm11/sardisense) | No description provided. | TypeScript | ⭐ 0 |
 | 🟨 [**prasoonm11**](https://github.com/Prasoonm11/prasoonm11) | No description provided. | JavaScript | ⭐ 0 |
 | 🔷 [**portfolio**](https://github.com/Prasoonm11/portfolio) | No description provided. | TypeScript | ⭐ 0 |
 | 🐍 [**vechicular_fog_project**](https://github.com/Prasoonm11/vechicular_fog_project) | No description provided. | Python | ⭐ 0 |
 | 🔷 [**templatetnt**](https://github.com/Prasoonm11/templatetnt) | No description provided. | TypeScript | ⭐ 0 |
 
-<sub>🔄 Auto-updated from GitHub on 2026-12-19</sub>
+<sub>🔄 Auto-updated from GitHub on 2026-12-20</sub>
 
 </div>
 <!-- PROJECTS:END -->
